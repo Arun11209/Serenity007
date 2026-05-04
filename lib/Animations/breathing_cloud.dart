@@ -2,6 +2,7 @@
 ///
 /// This widget provides a visual breathing guide that cycles through
 /// inhale, hold, and exhale phases with corresponding images and timing.
+library;
 
 import 'package:flutter/material.dart';
 import 'dart:async';

@@ -3,6 +3,7 @@
 /// This screen guides users through a scent-based grounding exercise
 /// to help shift their focus and achieve a calmer mental state.
 /// Features flower imagery and smell visualization prompts.
+library;
 
 import 'package:flutter/material.dart';
 

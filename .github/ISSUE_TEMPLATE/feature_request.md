@@ -1,6 +1,6 @@
 ---
 name: 💡 Feature Request
-about: Suggest a new feature or improvement for Calm Attack
+about: Suggest a new feature or improvement for Serenity Anchor
 title: '[FEATURE] '
 labels: enhancement
 assignees: FatoomRe

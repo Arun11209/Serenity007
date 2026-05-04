@@ -3,6 +3,7 @@
 /// This screen congratulates users on completing their panic attack
 /// management session and displays session statistics including
 /// the total time spent in the exercises.
+library;
 
 import 'package:flutter/material.dart';
 

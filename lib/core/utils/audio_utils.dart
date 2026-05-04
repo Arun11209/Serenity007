@@ -2,6 +2,7 @@
 ///
 /// This file contains helper functions and utilities for handling
 /// audio playback throughout the app in a consistent manner.
+library;
 
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/foundation.dart';

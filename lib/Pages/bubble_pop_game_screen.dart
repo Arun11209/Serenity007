@@ -3,6 +3,7 @@
 /// This screen provides an interactive bubble-popping game designed to
 /// help users focus their attention and redirect anxious thoughts through
 /// concentration on sequential number-based gameplay.
+library;
 
 import 'package:flutter/material.dart';
 import 'dart:math';
@@ -35,13 +36,13 @@ class BubblePopGameScreen extends StatefulWidget {
 
 class _BubblePopGameScreenState extends State<BubblePopGameScreen> {
   /// List of bubble positions on screen
-  List<Offset> _bubbles = [];
+  final List<Offset> _bubbles = [];
 
   /// List of bubble numbers (1 to 20)
-  List<int> _bubbleNumbers = [];
+  final List<int> _bubbleNumbers = [];
 
   /// List of bubble colors
-  List<Color> _bubbleColors = [];
+  final List<Color> _bubbleColors = [];
 
   /// The next correct number the user should tap
   int _nextNumberToPop = 1;
@@ -275,7 +276,7 @@ class _BubblePopGameScreenState extends State<BubblePopGameScreen> {
     final double bubbleSize = screenWidth * AppSizes.bubbleSizeRatio;
 
     return Center(
-      child: Container(
+      child: SizedBox(
         width: screenWidth * 0.9, // Use 90% of screen width
         height: bubbleAreaHeight,
         child: Stack(

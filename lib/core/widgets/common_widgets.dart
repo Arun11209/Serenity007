@@ -2,6 +2,7 @@
 ///
 /// This file contains reusable UI components that maintain consistency
 /// across different screens and reduce code duplication.
+library;
 
 import 'package:flutter/material.dart';
 import '../constants/app_constants.dart';

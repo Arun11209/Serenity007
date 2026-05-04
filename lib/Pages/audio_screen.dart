@@ -3,6 +3,7 @@
 /// This screen provides a sound therapy experience with nature and ambient
 /// sounds to help users focus their attention and achieve a calmer mental state.
 /// Features multiple audio tracks with visual spectrum animation.
+library;
 
 import 'package:flutter/material.dart';
 import 'package:audioplayers/audioplayers.dart';

@@ -1,8 +1,8 @@
-# 🤝 Contributing to Calm Attack
+# 🤝 Contributing to Serenity Anchor
 
 > *Together, we can build a sanctuary for minds in distress*
 
-Thank you for considering contributing to **Calm Attack**! Your involvement helps us create a better, more accessible tool for people experiencing panic attacks. Every contribution, no matter how small, makes a difference in someone's life.
+Thank you for considering contributing to **Serenity Anchor**! Your involvement helps us create a better, more accessible tool for people experiencing panic attacks. Every contribution, no matter how small, makes a difference in someone's life.
 
 ## 🌟 Table of Contents
 

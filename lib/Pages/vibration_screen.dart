@@ -3,6 +3,7 @@
 /// This screen provides a tactile grounding exercise using device vibration
 /// combined with visual animation to help users focus their attention
 /// and achieve a calmer mental state.
+library;
 
 import 'package:flutter/material.dart';
 import 'package:rive/rive.dart';

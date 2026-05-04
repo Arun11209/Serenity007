@@ -3,6 +3,7 @@
 /// This screen serves as the main entry point where users begin their
 /// panic attack management session. It provides a welcoming interface
 /// with clear call-to-action to start the breathing exercise.
+library;
 
 import 'dart:math';
 import 'package:flutter/material.dart';

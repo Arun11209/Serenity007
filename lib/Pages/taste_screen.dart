@@ -3,6 +3,7 @@
 /// This screen guides users through a taste-based grounding exercise
 /// to help shift their focus and achieve a calmer mental state.
 /// Features food imagery and taste visualization prompts.
+library;
 
 import 'package:flutter/material.dart';
 

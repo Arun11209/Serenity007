@@ -1,34 +1,35 @@
-/// Main entry point for the Calm Attack application.
+/// Main entry point for the Serenity Anchor application.
 ///
 /// This file initializes the Flutter app with proper configuration
 /// and sets up the initial route to the start screen.
+library;
 
 import 'package:flutter/material.dart';
 import 'Pages/start_screen.dart';
 import 'core/constants/app_constants.dart';
 
-/// Main function that starts the Calm Attack application.
+/// Main function that starts the Serenity Anchor application.
 ///
 /// This function initializes the Flutter app with:
 /// - Disabled debug banner for a cleaner look
 /// - Proper material design configuration
 /// - Initial route to the start screen
 void main() {
-  runApp(const CalmAttackApp());
+  runApp(const SerenityAnchorApp());
 }
 
-/// Root application widget for Calm Attack.
+/// Root application widget for Serenity Anchor.
 ///
 /// This widget configures the MaterialApp with consistent theming
 /// and navigation setup for the entire application.
-class CalmAttackApp extends StatelessWidget {
-  const CalmAttackApp({super.key});
+class SerenityAnchorApp extends StatelessWidget {
+  const SerenityAnchorApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       // App configuration
-      title: 'Calm Attack',
+      title: 'Serenity Anchor',
       debugShowCheckedModeBanner: false,
 
       // Theme configuration

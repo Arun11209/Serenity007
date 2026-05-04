@@ -2,6 +2,7 @@
 ///
 /// This file contains all the constants used throughout the application
 /// to maintain consistency and make the code more maintainable.
+library;
 
 import 'package:flutter/material.dart';
 

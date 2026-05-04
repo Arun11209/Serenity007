@@ -3,6 +3,7 @@
 /// This screen provides a guided breathing exercise to help users
 /// manage panic attacks through controlled breathing patterns.
 /// Features a visual breathing animation and clear phase indicators.
+library;
 
 import 'package:flutter/material.dart';
 

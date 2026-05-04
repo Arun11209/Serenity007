@@ -1,8 +1,8 @@
-# 📚 Calm Attack - Complete Documentation
+# 📚 Serenity Anchor - Complete Documentation
 
-> *Your comprehensive guide to understanding, using, and contributing to Calm Attack*
+> *Your comprehensive guide to understanding, using, and contributing to Serenity Anchor*
 
-Welcome to the complete documentation for **Calm Attack** - the open-source Flutter app designed to help people manage panic attacks through scientifically-backed grounding techniques.
+Welcome to the complete documentation for **Serenity Anchor** - the open-source Flutter app designed to help people manage panic attacks through scientifically-backed grounding techniques.
 
 ## 🌟 Table of Contents
 
@@ -456,7 +456,7 @@ dev_dependencies:
 
 ## 🌟 Thank You
 
-*Your interest in Calm Attack means the world to us. Whether you're a user finding peace or a contributor building hope, you're part of something beautiful.*
+*Your interest in Serenity Anchor means the world to us. Whether you're a user finding peace or a contributor building hope, you're part of something beautiful.*
 
 **Together, we're transforming panic into peace, one breath at a time.** 💙
 

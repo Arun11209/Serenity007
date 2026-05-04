@@ -1,6 +1,6 @@
 ---
 name: 🐛 Bug Report
-about: Report a bug to help us improve Calm Attack
+about: Report a bug to help us improve Serenity Anchor
 title: '[BUG] '
 labels: bug
 assignees: FatoomRe
@@ -43,4 +43,4 @@ assignees: FatoomRe
 
 ---
 
-*Thank you for helping us make Calm Attack better for everyone! 💙*
+*Thank you for helping us make Serenity Anchor better for everyone! 💙*

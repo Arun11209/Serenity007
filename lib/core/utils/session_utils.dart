@@ -2,6 +2,7 @@
 ///
 /// This file contains utilities for managing user sessions,
 /// tracking time, and handling session-related data.
+library;
 
 /// Session management utilities class.
 ///

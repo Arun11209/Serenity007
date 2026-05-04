@@ -2,6 +2,7 @@
 ///
 /// This file contains helper functions and utilities for handling
 /// navigation throughout the app in a consistent manner.
+library;
 
 import 'package:flutter/material.dart';
 
